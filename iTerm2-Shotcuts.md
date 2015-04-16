@@ -56,3 +56,11 @@ command | description
 `cmd + enter` | toggle full screen
 `cmd + +` | make font larger
 `cmd + -` | make font smaller
+
+### Other commands
+
+command | description
+--- | ---
+`source ~/.zshrc` | reload .zshrc
+`exec zsh` | restart zsh
+`cmd + ,` | settings
