@@ -187,3 +187,7 @@ Command | Description
 `,d` | Go to the Class/Method definition
 `,r` | Rename object definition
 `,n` | Show where command is usage
+
+
+## More References
+[http://www.fprintf.net/vimCheatSheet.html](http://www.fprintf.net/vimCheatSheet.html)
