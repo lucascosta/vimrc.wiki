@@ -11,8 +11,6 @@ command | description
 `control + y` | paste from memory
 `control + arrows` | jump words
 `control + r` | search the history backwards
-`control + l` / `cmd + k` | clear
-
 
 ### Bash bang (!) substitutions
 
