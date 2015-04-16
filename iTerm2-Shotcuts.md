@@ -64,3 +64,4 @@ command | description
 `source ~/.zshrc` | reload .zshrc
 `exec zsh` | restart zsh
 `cmd + ,` | settings
+`ll`| ls -l
