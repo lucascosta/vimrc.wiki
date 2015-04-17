@@ -42,6 +42,7 @@ Command | Description
 `S` | delete line at cursor and substitute text (same as cc)
 `xp` | transpose two letters (delete and paste, technically)
 `u` | undo
+`Ctrl + Shift + r` | redo
 `.` | repeat last command
 
 #### Marking text (visual mode)
@@ -133,8 +134,8 @@ Command | Description
 #### Views
 Command | Description
 --- | ---
-`<Control+w>+arrows` | Navigate via split panels
-`<Control>+w+w` | Alternative navigate vim split panels
+`Control+ w + arrows` | Navigate via split panels
+`Control + ww` | Alternative navigate vim split panels
 `,w or ,x` | Next buffer navigate
 `,q or ,z` | previous buffer navigate
 `SHIFT+t` | Create a tab
