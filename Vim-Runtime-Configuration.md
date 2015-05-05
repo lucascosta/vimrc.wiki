@@ -99,6 +99,9 @@ Command | Description
 `N` | repeat search in opposite direction
 `:%s/old/new/g` | replace all old with new throughout file
 `:%s/old/new/gc` | replace all old with new throughout file with confirmations
+`:noh` | turn off search highlighting until the next search
+`:set hlsearch!` | toggle search highlighting
+`:set nohlsearch` | turn off search highlighting completely
 
 #### Working with multiple files
 Command | Description
